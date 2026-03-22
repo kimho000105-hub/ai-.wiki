@@ -95,6 +95,7 @@ a5:gemini가 아무래도 내용도 제일많고 다양한거 같아서 gemini�
 
 activity2 test4
 q1:이미지나 PDF 파일 업로드 후 이 이미지(또는 문서)를 설명해줘
+https://github.com/kimho000105-hub/ai-/issues/1#issue-4114736580
 a1: 일단 제 한국사 능력자격증 1급 사진을 업로드 했고 밑에 각 ai의 답변입니다 개인정보는 다빼고 올렸습니다 
 gpt
 이 이미지는 한국사능력검정시험 인증서야.
