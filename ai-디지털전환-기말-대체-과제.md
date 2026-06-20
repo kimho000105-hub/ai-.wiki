@@ -14,3 +14,7 @@
 
 [cafe_sales_data.csv](https://github.com/user-attachments/files/29159804/cafe_sales_data.csv)
 클로드로 제작한 가상 카페 매출 내역이랑 판매 목록입니다
+
+어도비 firefly로 제작한 이미지 입니다
+<img width="1316" height="781" alt="image" src="https://github.com/user-attachments/assets/cf0b69f8-5d04-4ca4-ad85-156d0ba10004" />
+<img width="1397" height="729" alt="image" src="https://github.com/user-attachments/assets/5d5b92e4-5c8e-4ade-940c-0a29ab690f21" />
